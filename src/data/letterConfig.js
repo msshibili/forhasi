@@ -32,7 +32,7 @@ export const letterConfig = {
     placeholder: 'Type your secret word...',
     buttonLabel: 'Unlock My Surprise',
     // You can supply one or more accepted answers (case- and space-insensitive)
-    acceptedAnswers: ['hasi'],
+    acceptedAnswers: ['hasims'],
     // Set to '' (empty string) to hide the hint line
     hint: '',
     // Gentle animated messages shown when an answer doesn't match
